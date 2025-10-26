@@ -1,0 +1,13 @@
+livekit
+livekit-agents>=1.2.0
+livekit-plugins-silero>=0.6.0
+livekit-plugins-cartesia>=0.4.0
+livekit-plugins-openai>=0.10.0
+livekit-plugins-assemblyai>=0.7.0
+python-dotenv
+openai>=1.0.0  # For Whisper transcription
+pydub  # For audio processing
+numpy
+websockets  # For WebSocket client
+opencv-python  # For video frame processing
+Pillow
